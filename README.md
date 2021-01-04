@@ -1,1 +1,1 @@
-feat: initial commit\nrefactor: extract validation logic into utils\nstyle: format code with prettier\nMerge pull request #12 from feature/auth\nfix: handle edge case in data grouping\n
+feat: initial commit\nrefactor: extract validation logic into utils\nstyle: format code with prettier\nMerge pull request #12 from feature/auth\nfix: handle edge case in data grouping\nstyle: format code with prettier\n
