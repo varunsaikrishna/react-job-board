@@ -1,1 +1,1 @@
-feat: initial commit\nrefactor: extract validation logic into utils\n
+feat: initial commit\nrefactor: extract validation logic into utils\nstyle: format code with prettier\n
